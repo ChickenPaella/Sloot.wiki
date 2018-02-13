@@ -66,7 +66,7 @@ GET /executives
 
 * Response
 ```json
-SUCCESS { "code" : 200, "message" : "Success" , "content" : 
+SUCCESS { "code" : 200, "message" : "Success" , "data" : 
 [
 {
 "student_num" : 12345678,
@@ -141,7 +141,7 @@ GET /board/study
 
 * Response
 ```json
-SUCCESS { "code" : 200, "message" : "Success" , "content" : 
+SUCCESS { "code" : 200, "message" : "Success" , "data" : 
 [
 {
 "seq" : 1,
@@ -171,7 +171,7 @@ GET /board/study/{board_seq}
 
 * Response
 ```json
-SUCCESS { "code" : 200, "message" : "Success" , "content" : 
+SUCCESS { "code" : 200, "message" : "Success" , "data" : 
 {
 "seq" : 1,
 "title" : "제목1",
@@ -247,7 +247,7 @@ GET /board/study/{board_seq}/reply
 
 * Response
 ```json
-SUCCESS { "code" : 200, "message" : "Success" , "content" : 
+SUCCESS { "code" : 200, "message" : "Success" , "data" : 
 [
 {
 "writer" : "홍길동",
