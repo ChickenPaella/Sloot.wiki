@@ -112,6 +112,28 @@ SUCCESS { "code" : 200, "message" : "Success" }
 FAIL { "code" : 500, "message" : "Fail" }
 ```
 
+## 게시물 수정
+```http
+PUT /board/study/{board_seq}
+```
+
+* Request
+```json
+{
+"title" : "제목",
+"content" : "내용"
+}
+```
+
+* Response
+```json
+SUCCESS { "code" : 200, "message" : "Success" }
+```
+```json
+FAIL { "code" : 500, "message" : "Fail" }
+```
+
+
 ## 게시물 리스트
 ```http
 GET /board/study
@@ -198,6 +220,26 @@ SUCCESS { "code" : 200, "message" : "Success" }
 FAIL { "code" : 500, "message" : "Fail" }
 ```
 
+## 댓글 수정
+```http
+PUT /board/study/{board_seq}/reply/{reply_seq}
+```
+
+* Request
+```json
+{
+"content" : "댓글"
+}
+```
+
+* Response
+```json
+SUCCESS { "code" : 200, "message" : "Success" }
+```
+```json
+FAIL { "code" : 500, "message" : "Fail" }
+```
+
 ## 댓글 리스트
 ```http
 GET /board/study/{board_seq}/reply
@@ -227,6 +269,19 @@ FAIL { "code" : 500, "message" : "Fail" }
 ## 댓글 삭제
 ```http
 POST /board/study/{board_seq}/reply/{reply_seq}
+```
+
+* Response
+```json
+SUCCESS { "code" : 200, "message" : "Success" }
+```
+```json
+FAIL { "code" : 500, "message" : "Fail" }
+```
+
+# 캘린더(임시)
+```http
+GET /calendar
 ```
 
 * Response
