@@ -1,13 +1,57 @@
 # 회원
 ## 가입
+```http
+POST /users/join
+```
+
+* Request
+```json
+{
+"id" : "abc",
+"password" : " ",
+"student_num" : "12345678",
+"name" : "홍길동",
+"position" : "회장",
+"sex" : "남",
+"phone_number" : "010-1234-5678"
+}
+```
+
+* Response
+```json
+SUCCESS { "code" : "200", "message" : "Success" }
+```
+```json
+FAIL { "code" : "500", "message" : "Fail" }
+```
 
 ## 로그인
+```http
+POST /users/login
+```
+
+* Request
+```json
+{
+"id" : "abc",
+"password" : " "
+}
+```
+
+* Response
+```json
+SUCCESS { "code" : "200", "message" : "Success" }
+```
+```json
+FAIL { "code" : "500", "message" : "Fail" }
+```
 
 ## 탈퇴
 
+
 # 임원 소개
 ```http
-GET /executive
+GET /executives
 ```
 
 * Response
@@ -31,7 +75,7 @@ SUCCESS { "code" : "200", "message" : "Success" , "content" :
 ]
 ```
 ```json
-FAIL { "code" : "200", "message" : "Fail" }
+FAIL { "code" : "500", "message" : "Fail" }
 ```
 
 # 스터디 게시판
