@@ -288,7 +288,7 @@ FAIL { "code" : 500, "message" : "Fail" }
 
 ## 댓글 삭제
 ```http
-POST /board/study/{board_seq}/reply/{reply_seq}
+DELETE /board/study/{board_seq}/reply/{reply_seq}
 ```
 
 * Response
