@@ -25,6 +25,26 @@ SUCCESS { "code" : 200, "message" : "Success" }
 FAIL { "code" : 500, "message" : "Fail" }
 ```
 
+## 비밀번호 변경
+```http
+PUT /users
+```
+
+* Request
+```json
+{
+"password" : " "
+}
+```
+
+* Response
+```json
+SUCCESS { "code" : 200, "message" : "Success" }
+```
+```json
+FAIL { "code" : 500, "message" : "Fail" }
+```
+
 ## 로그인
 ```http
 POST /users/login
